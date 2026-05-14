@@ -31,6 +31,7 @@ Exemplo:
   "data": "2026-05-14",
   "descricao": "Fui trabalhar de bicicleta"
 }
+```
 
 ## Como executar o projeto
 
